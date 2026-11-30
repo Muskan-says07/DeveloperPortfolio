@@ -1,0 +1,59 @@
+=== ls -la ~ ===
+total 21991
+drwxr-xr-x 1 muskan 197121        0 Nov 30 13:48 ./
+drwxr-xr-x 1 muskan 197121        0 Sep  8 04:04 ../
+drwxr-xr-x 1 muskan 197121        0 Sep  9 20:37 .arduinoIDE/
+drwxr-xr-x 1 muskan 197121        0 Sep 11 17:49 .cache/
+drwxr-xr-x 1 muskan 197121        0 Nov 30 13:32 .codex/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 17:25 .copilot/
+-rw-r--r-- 1 muskan 197121       63 Nov 30 13:45 .gitconfig
+drwxr-xr-x 1 muskan 197121        0 Sep 14 11:27 .idlerc/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 22:02 .ipython/
+-rw-r--r-- 1 muskan 197121       26 Nov 30 13:48 .lesshst
+drwxr-xr-x 1 muskan 197121        0 Sep  8 21:47 .local/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 05:07 .vscode/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 05:07 .vscode-shared/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 AppData/
+lrwxrwxrwx 1 muskan 197121       31 Sep  8 01:24 Application Data -> /c/Users/muskan/AppData/Roaming/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 Contacts/
+lrwxrwxrwx 1 muskan 197121       59 Sep  8 01:24 Cookies -> /c/Users/muskan/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 muskan 197121        0 Nov 30 13:28 Desktop/
+drwxr-xr-x 1 muskan 197121        0 Oct 14 21:19 Documents/
+drwxr-xr-x 1 muskan 197121        0 Nov 30 13:23 Downloads/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 Favorites/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 Links/
+lrwxrwxrwx 1 muskan 197121       29 Sep  8 01:24 Local Settings -> /c/Users/muskan/AppData/Local/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 Music/
+lrwxrwxrwx 1 muskan 197121       25 Sep  8 01:24 My Documents -> /c/Users/muskan/Documents/
+-rw-r--r-- 1 muskan 197121 16777216 Nov 30 13:10 NTUSER.DAT
+-rw-r--r-- 1 muskan 197121    65536 Sep  8 01:24 NTUSER.DAT{53aef21a-3af6-11f1-b205-9074ae4c58d3}.TM.blf
+-rw-r--r-- 1 muskan 197121   524288 Sep  8 01:24 NTUSER.DAT{53aef21a-3af6-11f1-b205-9074ae4c58d3}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 muskan 197121   524288 Sep  8 01:24 NTUSER.DAT{53aef21a-3af6-11f1-b205-9074ae4c58d3}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 muskan 197121       67 Sep  8 01:24 NetHood -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 muskan 197121        0 Nov 30 13:12 OneDrive/
+drwxr-xr-x 1 muskan 197121        0 Sep 15 19:09 Pictures/
+lrwxrwxrwx 1 muskan 197121       67 Sep  8 01:24 PrintHood -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 muskan 197121       56 Sep  8 01:24 Recent -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:24 Saved Games/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 04:04 Searches/
+lrwxrwxrwx 1 muskan 197121       56 Sep  8 01:24 SendTo -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 muskan 197121       60 Sep  8 01:24 Start Menu -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 muskan 197121       59 Sep  8 01:24 Templates -> /c/Users/muskan/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 muskan 197121        0 Sep  8 01:30 Videos/
+-rw-r--r-- 1 muskan 197121   262144 Sep  8 01:24 ntuser.dat.LOG1
+-rw-r--r-- 1 muskan 197121  4300800 Sep  8 01:24 ntuser.dat.LOG2
+-rw-r--r-- 1 muskan 197121       20 Sep  8 01:24 ntuser.ini
+
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      603     602     603      17540  pty0      197609 13:26:29 /usr/bin/bash
+      602       1     602      15436  ?         197609 13:26:29 /usr/bin/mintty
+      796     603     796       5372  pty0      197609 13:55:57 /usr/bin/ps
+      797     603     796      25556  pty0      197609 13:55:57 /usr/bin/head
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  106G  370G  23% /
+
+=== free -h ===
+bash: free: command not found
